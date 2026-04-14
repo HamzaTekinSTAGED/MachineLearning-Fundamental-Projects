@@ -1,0 +1,7 @@
+def r2score(X,y):
+    avg_Y = np.mean(y)
+    prd_Y = predict(X,y)
+    SSR = np.dot((y - prd_Y)**2)
+    SST = np.dot((y - avg_Y)**2)
+    r2 = 1- SSR/SST
+    return r2
